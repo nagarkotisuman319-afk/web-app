@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crest - Contact Us</title>
+    <meta name="description" content="Get in touch with Crest for reservations, inquiries, or special requests. We're here to make your stay exceptional.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header section for branding -->
+    <header>
+        <h1>Crest</h1>
+    </header>
+    <!-- Navigation menu for site-wide links -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="spa.html">Spa</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="bar-restaurant.html">Bar & Restaurant</a></li>
+            <li><a href="events.html">Events & Conferences</a></li>
+            <li><a href="weddings.html">Weddings</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <!-- Main content area -->
+    <main>
+        <section>
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you! Whether you have questions about our services, need to make a reservation, or want to plan a special event, our team is here to assist you.</p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
+                <div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Get In Touch</h3>
+                    <p><strong>Address:</strong><br>123 Luxury Avenue<br>Downtown City, ST 12345</p>
+                    <p><strong>Phone:</strong><br>+1 (555) 123-4567</p>
+                    <p><strong>Email:</strong><br>reservations@crownhotel.com</p>
+                    <p><strong>Hours:</strong><br>24/7 Front Desk</p>
+                </div>
+
+                <div>
+                    <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Send Us a Message</h3>
+                    <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <form id="contact-form">
+                <div>
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div>
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                <div>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567">
+                </div>
+                <div>
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject">
+                        <option value="">Select a subject</option>
+                        <option value="reservation">Room Reservation</option>
+                        <option value="spa">Spa Services</option>
+                        <option value="events">Events & Conferences</option>
+                        <option value="weddings">Wedding Planning</option>
+                        <option value="dining">Restaurant Reservations</option>
+                        <option value="feedback">General Feedback</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required placeholder="Tell us how we can help you..."></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <!-- Area for feedback messages -->
+            <div id="form-feedback"></div>
+        </section>
+    </main>
+    <!-- Footer with copyright -->
+    <footer>
+        <p>&copy; 2026 Crest. All rights reserved.</p>
+    </footer>
+    <!-- Link to JavaScript file for interactivity -->
+    <script src="java.js"></script>
+</body>
+</html>
+    <script src="java.js"></script>
+</body>
+</html>
